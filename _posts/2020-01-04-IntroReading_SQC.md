@@ -17,7 +17,7 @@ Introductory guide: [A quantum engineer's guide to superconducting qubits](https
 
 History and development: [Quantum information processing with superconducting circuits: a review](https://doi.org/10.1088/1361-6633/aa7e1a)
 
-**Theses** in [Martinis group](http://web.physics.ucsb.edu/~martinisgroup/), [Schoelkopf Lab](https://rsl.yale.edu/)
+**Theses** in Martinis group, [Schoelkopf Lab](https://rsl.yale.edu/)
 
 
 
